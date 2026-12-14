@@ -7,8 +7,8 @@ import { getDailyProblem } from "@/lib/problems/service";
 import { DailyChallengeStatus } from "./daily-challenge-status";
 
 export const metadata: Metadata = {
-  title: "Daily Problem | WoHoTech",
-  description: "Solve today's WoHoTech coding challenge with examples, constraints, and tags.",
+  title: "Daily Coding Challenge | WohoCode",
+  description: "Solve today's daily coding challenge on WohoCode. A fresh problem every day to sharpen your DSA skills — with examples, constraints, hints, and an online judge.",
 };
 
 function difficultyTone(difficulty: string) {

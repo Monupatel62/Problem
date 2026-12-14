@@ -6,8 +6,8 @@ import type { ProblemDefinition } from "@/lib/problems/bank";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Problems — WohoCode",
-  description: "Practice 94+ coding problems with an online judge. DSA, algorithms, competitive programming.",
+  title: "Coding Problems — Practice DSA & Algorithms | WohoCode",
+  description: "Practice 100+ coding problems with an online judge on WohoCode. Arrays, strings, trees, graphs, DP, sorting — structured problem sets for interview prep.",
 };
 
 const BACKEND_URL = (process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000").replace(/\/$/, "");
